@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "food3d_melon_slice",
+    "metalness_emissive_roughness": "food3d_melon_slice_mer",
+    "normal": "food3d_melon_slice_normal"
+  }
+}

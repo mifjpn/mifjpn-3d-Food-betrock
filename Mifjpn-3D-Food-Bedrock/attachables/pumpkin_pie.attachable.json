@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:pumpkin_pie",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_food/food3d_pumpkin_pie",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.food_wedge"
+      },
+      "animations": {
+        "fp_hold": "animation.mifjpn.food.first_person",
+        "tp_hold": "animation.mifjpn.food.third_person",
+        "eat": "animation.mifjpn.food.eat_motion"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "fp_hold": "c.is_first_person"
+          },
+          {
+            "tp_hold": "!c.is_first_person"
+          },
+          {
+            "eat": "q.is_using_item"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

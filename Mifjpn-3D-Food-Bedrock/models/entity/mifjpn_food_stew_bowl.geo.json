@@ -1,0 +1,110 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.food_stew_bowl",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "food_body",
+          "parent": "root_item",
+          "pivot": [
+            0.08,
+            2.0,
+            -0.06
+          ],
+          "rotation": [
+            2.5,
+            -3.5,
+            1.8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.7,
+                2.3,
+                -2.7
+              ],
+              "size": [
+                5.4,
+                0.8,
+                5.4
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "food_garnish",
+          "parent": "food_body",
+          "pivot": [
+            -0.05,
+            3.2,
+            0.05
+          ],
+          "rotation": [
+            -1.8,
+            4.2,
+            -1.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.4,
+                0.0,
+                -2.4
+              ],
+              "size": [
+                4.8,
+                0.8,
+                4.8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3.3,
+                0.7,
+                -3.3
+              ],
+              "size": [
+                6.6,
+                2.5,
+                6.6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

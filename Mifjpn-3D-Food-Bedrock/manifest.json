@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Food PBR (Bedrock)",
+    "description": "3D Attachable Handheld Foods, Animated Eating Motion & 128x Glaze/Gold PBR Textures for Bedrock 26.0+",
+    "uuid": "00a3cc66-1416-5eeb-8496-ce211bacf45a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "09a26fa9-bfaa-59dc-8e08-cb4424e293a0",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
