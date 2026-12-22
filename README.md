@@ -8,8 +8,6 @@
 
 Procedural **3D Attachable Handheld Food Geometries, Eating Kinematics & 128x128 Culinary PBR Overlay (`Mifjpn-3D-Food-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者モデルを使用せず、統合版ネイティブの 3D Attachable 食料ジオメトリ全16種（食事中の噛み取りモーション付き）と、焼き目・肉汁グレーズ・24K金リンゴ反射・グロウベリー発光を備えた 128x128 PBR テクスチャ（`_normal` / `_mer`）を `NumPy` + `Pillow` から自動合成する立体食料 PBR パック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -28,9 +26,6 @@ Procedural **3D Attachable Handheld Food Geometries, Eating Kinematics & 128x128
 | :--- | :--- |
 | **`Mifjpn-3D-Food-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D attachable & 128x PBR food overlay |
 | `Mifjpn-3D-Food-Bedrock/` | Unpacked 3D `.geo.json`, 16 attachables, eating animations, PBR textures & `pack_icon.png` |
-| `food_solver.py` | Noise perturbation, Gaussian kernel & DirectX (`-Y`) normal/MER serializer |
-| `food_assets.py` | 8-profile 3D food `.geo.json` builder, 16 attachables, 3D PBR UV atlases, 128x item PBR & `pack_icon.png` |
-| `build_food_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
